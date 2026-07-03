@@ -122,7 +122,7 @@ def enviar_tempo_casa(destinatario: str, nome: str, login: str, mensagem: str, i
         template_path = TEMPLATES_DIR / "email_6meses.html"
         assunto = "🎉 6 meses de casa! - Parabéns!"
     elif "ano" in mensagem:
-        template_path = TEMPLATES_DIR / "email_aniversario_empresa.html"
+        template_path = TEMPLATES_DIR / "email_aniversario.html"
         assunto = f"🎉 {mensagem} - Parabéns!"
     else:
         print(f"  ⚠️ Tipo de comemoração não identificado para {nome}")
